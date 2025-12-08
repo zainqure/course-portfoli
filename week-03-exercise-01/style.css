@@ -13,7 +13,7 @@ body {
 
 /* Card container */
 .card {
-    max-width: 600px;
+    max-width: 100px;
     margin: 0 auto 20px auto; /* top 0, left/right auto (centered), bottom 20px */
     padding: 24px;
     background-color: #071f40;
